@@ -15,7 +15,7 @@
 | 第一次运行，先用电脑试一杯 | [快速开始](https://github.com/DC1024/RecipeInk/wiki/快速开始) |
 | 记录比例、按杯换算、保留最近三版 | [配方与历史](https://github.com/DC1024/RecipeInk/wiki/配方与历史) |
 | 把盎司换成毫升，给原有配方翻译原料和杯型 | [配方本地化](https://github.com/DC1024/RecipeInk/wiki/配方本地化) |
-| 查找网上的配方，补完空白参数再入库 | [搜索与收录](https://github.com/DC1024/RecipeInk/wiki/搜索与收录) |
+| 查 48 份内置配方，比较中文公开源和咖啡方案 | [搜索与收录](https://github.com/DC1024/RecipeInk/wiki/搜索与收录) |
 | 复现官网的冰拿铁，或上传自己的图片 | [饮品插画](https://github.com/DC1024/RecipeInk/wiki/饮品插画) |
 | 同时做几杯，核对总用量，保存常用组合 | [多饮品同屏](https://github.com/DC1024/RecipeInk/wiki/多饮品同屏) |
 | 选择横竖屏、单键、无键或 USB 导图 | [屏幕与方向](https://github.com/DC1024/RecipeInk/wiki/屏幕与方向) |
@@ -26,7 +26,7 @@
 
 ## 开始之前，先了解三件事
 
-- **初始配方库为空。** 可直接手填，或从 [示例目录](https://github.com/DC1024/RecipeInk/tree/main/examples) 导入 JSON。日常录入、本地搜索、版本历史和制作卡都可以离线使用，无需模型密钥。
+- **初始配方库为空。** 可从[内置配方](https://github.com/DC1024/RecipeInk/wiki/搜索与收录)收录，也可直接手填，或从 [示例目录](https://github.com/DC1024/RecipeInk/tree/main/examples) 导入 JSON。日常录入、本地搜索、版本历史和制作卡都可以离线使用，无需模型密钥。
 - **保存后要在屏端更新。** 浏览器可以在线同步。兼容的墨水屏要主动取图，图片导入设备则需重新导入。能独立保图的设备在确认换图后可以关闭配置服务。
 - **先确认设备能力。** 当前已验证网页阅读、黑白 PNG 输出与取图协议模拟。实体屏、固件和厂商工具仍需逐型号验证。没有墨水屏也能完成全部入门练习。
 
