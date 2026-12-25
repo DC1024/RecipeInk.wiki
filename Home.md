@@ -14,6 +14,7 @@
 | --- | --- |
 | 第一次运行，先用电脑试一杯 | [快速开始](https://github.com/DC1024/RecipeInk/wiki/快速开始) |
 | 记录比例、按杯换算、保留最近三版 | [配方与历史](https://github.com/DC1024/RecipeInk/wiki/配方与历史) |
+| 把盎司换成毫升，给原有配方翻译原料和杯型 | [配方本地化](https://github.com/DC1024/RecipeInk/wiki/配方本地化) |
 | 查找网上的配方，补完空白参数再入库 | [搜索与收录](https://github.com/DC1024/RecipeInk/wiki/搜索与收录) |
 | 复现官网的冰拿铁，或上传自己的图片 | [饮品插画](https://github.com/DC1024/RecipeInk/wiki/饮品插画) |
 | 同时做几杯，核对总用量，保存常用组合 | [多饮品同屏](https://github.com/DC1024/RecipeInk/wiki/多饮品同屏) |

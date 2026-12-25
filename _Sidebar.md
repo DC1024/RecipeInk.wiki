@@ -3,6 +3,7 @@
 **开始使用**
 - [快速开始](https://github.com/DC1024/RecipeInk/wiki/快速开始)
 - [配方与历史](https://github.com/DC1024/RecipeInk/wiki/配方与历史)
+- [配方本地化](https://github.com/DC1024/RecipeInk/wiki/配方本地化)
 - [搜索与收录](https://github.com/DC1024/RecipeInk/wiki/搜索与收录)
 
 **制作与显示**
