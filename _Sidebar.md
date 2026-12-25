@@ -6,6 +6,7 @@
 - [搜索与收录](https://github.com/DC1024/RecipeInk/wiki/搜索与收录)
 
 **制作与显示**
+- [饮品插画](https://github.com/DC1024/RecipeInk/wiki/饮品插画)
 - [多饮品同屏](https://github.com/DC1024/RecipeInk/wiki/多饮品同屏)
 - [屏幕与方向](https://github.com/DC1024/RecipeInk/wiki/屏幕与方向)
 - [配对与取图](https://github.com/DC1024/RecipeInk/wiki/配对与取图)
