@@ -1,5 +1,7 @@
 **[RecipeInk 配方墨水](https://github.com/DC1024/RecipeInk/wiki/Home)**
 
+[v2.1.0 下载](https://github.com/DC1024/RecipeInk/releases/tag/v2.1.0) · [升级指南](https://github.com/DC1024/RecipeInk/wiki/更新与回退)
+
 **开始使用**
 - [快速开始](https://github.com/DC1024/RecipeInk/wiki/快速开始)
 - [配方与历史](https://github.com/DC1024/RecipeInk/wiki/配方与历史)

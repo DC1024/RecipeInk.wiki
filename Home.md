@@ -1,5 +1,7 @@
 # RecipeInk 配方墨水
 
+**[v2.1.0 下载与版本说明](https://github.com/DC1024/RecipeInk/releases/tag/v2.1.0)**　·　[已有数据如何升级](https://github.com/DC1024/RecipeInk/wiki/更新与回退)　·　[产品网站](https://dc1024.github.io/RecipeInk/)　·　[MIT 许可](https://github.com/DC1024/RecipeInk/blob/v2.1.0/LICENSE)
+
 把常做的饮品记在自己的配方库里。开工时选好饮品和杯数，在一张黑白制作卡上看用量与步骤。手机负责配置，平板、浏览器或兼容墨水屏负责展示。
 
 **[安装并做出第一张卡](https://github.com/DC1024/RecipeInk/wiki/快速开始)**　·　**[让三款饮品同时显示](https://github.com/DC1024/RecipeInk/wiki/多饮品同屏)**　·　**[为我的屏幕选接收方式](https://github.com/DC1024/RecipeInk/wiki/屏幕与方向)**
